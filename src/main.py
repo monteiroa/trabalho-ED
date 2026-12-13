@@ -1,3 +1,4 @@
+
 from src.importacao import carregar_dados
 from src.estatisticas import gerar_resumo_estatistico
 from src.relatorio import gerar_relatorio
@@ -8,20 +9,10 @@ from src.consultas import (
     obter_top_n,
 )
 
-from src.importacao import carregar_dados
-from src.consultas import (
-    buscar_por_texto,
-    filtrar_por_categoria,
-    filtrar_por_intervalo,
-    obter_top_n,
-)
-from src.estatisticas import gerar_resumo_estatistico
-from src.relatorio import gerar_relatorio
 
-
-# Exibe os resultados de forma organizada, limitando a saída no terminal
 def exibir_resultados(registros, limite=10):
     print(f"\nTotal encontrado: {len(registros)} registro(s).")
+
     if not registros:
         return
 
@@ -36,30 +27,49 @@ def exibir_resultados(registros, limite=10):
         print(f"... exibindo os {limite} primeiros de {len(registros)} registros.")
 
 
+def validar_dados(dados):
+    assert isinstance(dados, list), "dados deve ser uma lista"
+
+    chaves_esperadas = {
+        "Via_de_acesso",
+        "UF",
+        "nome_pais_correto",
+        "mes",
+        "ano",
+        "Chegadas"
+    }
+
+    for indice, registro in enumerate(dados):
+        assert isinstance(registro, dict), (
+            f"Registro {indice} não é um dicionário."
+        )
+
+        assert set(registro.keys()) == chaves_esperadas, (
+            f"Registro {indice} possui chaves incorretas."
+        )
+
+        assert isinstance(registro["ano"], int), (
+            f"Registro {indice}: 'ano' deve ser inteiro."
+        )
+
+        assert isinstance(registro["Chegadas"], int), (
+            f"Registro {indice}: 'Chegadas' deve ser inteiro."
+        )
+
+
 def main():
-    # ---- Módulos 1 e 2: Importação e Validação ----
     dados = carregar_dados()
 
     if len(dados) == 0:
         print("\nNenhum registro encontrado - verifique o caminho do CSV.")
         return
 
-    # Validação do contrato de dados
-    assert isinstance(dados, list), "dados deve ser uma lista"
-    assert isinstance(dados[0], dict), "cada registro deve ser um dicionário"
-    assert set(dados[0].keys()) == {
-        "Via_de_acesso", "UF", "nome_pais_correto",
-        "mes", "ano", "Chegadas"
-    }, "chaves do dicionário divergentes"
-    assert isinstance(dados[0]["ano"], int), "'ano' deve ser int"
-    assert isinstance(dados[0]["Chegadas"], int), "'Chegadas' deve ser int"
+    validar_dados(dados)
 
     print(f"\nIMPORTAÇÃO REALIZADA COM SUCESSO! ({len(dados)} registros carregados)")
 
-    # Calcula o resumo estatístico uma vez para agilizar as opções 6 e 7
     resumo = gerar_resumo_estatistico(dados)
 
-    # ---- Menu Interativo ----
     while True:
         print("\n" + "=" * 55)
         print("  SISTEMA DE ANÁLISE - CHEGADAS DE ESTRANGEIROS (2025)")
@@ -104,20 +114,24 @@ def main():
                 n = int(input("Quantos registros deseja listar? (ex: 5 ou 10): ").strip())
                 top_n = obter_top_n(dados, "Chegadas", n=n, maiores=True)
                 print(f"\nTOP {n} MAIORES REGISTROS INDIVIDUAIS:")
+
                 for pos, reg in enumerate(top_n, start=1):
                     print(
                         f"{pos}º - {reg['nome_pais_correto']} | {reg['UF']} | "
                         f"{reg['Via_de_acesso']} | {reg['mes']}: {reg['Chegadas']} chegadas"
                     )
+
             except ValueError:
                 print("\nErro: digite um número inteiro válido.")
 
         elif opcao == "6":
             print("\nESTATÍSTICAS GERAIS:")
+
             for chave, valor in resumo["gerais"].items():
                 print(f"- {chave}: {valor}")
 
             print("\nINSIGHTS:")
+
             for insight in resumo["insights"]:
                 print("-", insight)
 
@@ -135,3 +149,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+    
