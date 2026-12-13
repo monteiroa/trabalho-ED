@@ -1,5 +1,5 @@
 
-# Sistema de Análise de Dados do Turismo no Brasil
+# Trabalho-ED — Sistema de Análise de Dados do Turismo no Brasil
 
 ## Sobre o projeto
 
@@ -7,9 +7,9 @@ Este projeto foi desenvolvido como trabalho final da disciplina de Estruturas de
 
 O sistema tem como objetivo processar e analisar dados relacionados ao turismo no Brasil, utilizando informações sobre chegadas de turistas internacionais.
 
-A aplicação permite importar e armazenar os dados, realizar consultas, aplicar filtros, calcular estatísticas e gerar relatórios com informações relevantes extraídas da base de dados.
+A aplicação permite importar e armazenar dados, realizar consultas, aplicar filtros, calcular estatísticas e gerar relatórios com informações extraídas da base de dados.
 
-O sistema é desenvolvido em Python e executado pelo terminal, priorizando a utilização de estruturas de dados e algoritmos estudados na disciplina.
+O sistema é desenvolvido em Python e executado pelo terminal, aplicando conceitos de estruturas de dados e algoritmos estudados na disciplina.
 
 ## Funcionalidades
 
@@ -20,7 +20,6 @@ O sistema é desenvolvido em Python e executado pelo terminal, priorizando a uti
 
 ### 2. Consultas
 - Busca de registros.
-- Consulta por país, estado e via de acesso.
 - Filtragem de informações.
 - Ordenação dos resultados.
 
@@ -28,23 +27,36 @@ O sistema é desenvolvido em Python e executado pelo terminal, priorizando a uti
 - Quantidade total de registros.
 - Cálculo de soma e média.
 - Identificação de valores máximos e mínimos.
-- Agrupamento e frequência de informações.
+- Frequência e distribuição de informações.
 - Análise comparativa dos dados.
-- Rankings e identificação de padrões.
+- Identificação de padrões.
 
 ### 4. Relatórios
-- Geração de relatórios com resultados das consultas e análises.
-- Organização das informações estatísticas.
-- Apresentação de resultados e observações sobre os dados.
+- Geração de relatórios.
+- Organização de informações estatísticas.
+- Apresentação dos resultados das consultas e análises.
 
 ## Tecnologias utilizadas
 
-- **Python 3:** linguagem de programação utilizada no desenvolvimento.
-- **CSV:** formato utilizado como fonte de dados.
-- **Git:** controle de versão.
-- **GitHub:** hospedagem do código-fonte e colaboração entre os integrantes.
+- Python 3
+- Arquivos CSV
+- Git
+- GitHub
 
-O projeto prioriza o uso de recursos nativos do Python e a implementação de estruturas de dados e algoritmos trabalhados na disciplina.
+O projeto prioriza a utilização de recursos nativos do Python e a aplicação prática dos conceitos estudados na disciplina.
+
+## Base de dados
+
+A base de dados utilizada contém informações sobre chegadas de turistas internacionais ao Brasil.
+
+Entre os campos disponíveis estão:
+
+- Via de acesso;
+- Unidade da Federação (UF);
+- País de origem;
+- Mês;
+- Ano;
+- Quantidade de chegadas.
 
 ## Como executar
 
@@ -56,13 +68,13 @@ O projeto prioriza o uso de recursos nativos do Python e a implementação de es
 ### 2. Clonar o repositório
 
 ```bash
-git clone URL_DO_REPOSITORIO
+git clone https://github.com/monteiroa/trabalho-ED.git
 ```
 
 ### 3. Acessar a pasta do projeto
 
 ```bash
-cd NOME_DO_PROJETO
+cd trabalho-ED
 ```
 
 ### 4. Executar o sistema
@@ -73,33 +85,20 @@ Na pasta raiz do projeto, execute:
 python -m src.main
 ```
 
-## Estruturas de dados e algoritmos
+## Estruturas de dados utilizadas
 
 Durante o desenvolvimento, são aplicados conceitos fundamentais da disciplina de Estruturas de Dados, como:
 
-- Listas.
-- Dicionários.
-- Busca de registros.
-- Filtragem de dados.
-- Algoritmos de ordenação.
+- Listas;
+- Dicionários;
+- Busca de registros;
+- Filtragem de dados;
+- Algoritmos de ordenação;
 - Percorrimento e processamento de coleções.
-
-## Base de dados
-
-O projeto utiliza dados relacionados às chegadas de turistas internacionais ao Brasil.
-
-Entre as informações presentes nos registros estão:
-
-- Via de acesso.
-- Unidade da Federação (UF).
-- País de origem.
-- Mês.
-- Ano.
-- Quantidade de chegadas.
 
 ## Objetivo acadêmico
 
-O projeto busca aplicar, na prática, os conhecimentos adquiridos na disciplina de Estruturas de Dados, utilizando uma base de dados real para desenvolver operações de importação, armazenamento, consulta e análise de informações.
+Aplicar, na prática, os conhecimentos adquiridos na disciplina de Estruturas de Dados, utilizando uma base de dados real para desenvolver operações de importação, armazenamento, consulta e análise de informações.
 
 ---
 
@@ -108,3 +107,5 @@ O projeto busca aplicar, na prática, os conhecimentos adquiridos na disciplina 
 **Curso:** Análise e Desenvolvimento de Sistemas (ADS).
 
 **Disciplina:** Estruturas de Dados.
+
+**Repositório:** https://github.com/monteiroa/trabalho-ED
