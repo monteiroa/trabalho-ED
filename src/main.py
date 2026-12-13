@@ -1,5 +1,6 @@
 from src.importacao import carregar_dados
-
+from src.estatisticas import gerar_resumo_estatistico
+from src.relatorio import gerar_relatorio
 
 def main():
     dados = carregar_dados()
@@ -27,6 +28,26 @@ def main():
     print("\nTipo de armazenamento:", type(dados))
     print("Tipo de cada registro:", type(dados[0]))
     print("\nMódulos 1 e 2 validados com sucesso.")
+
+# ---- Módulo 4: Estatísticas ----
+    print("\nGERANDO ESTATÍSTICAS...")
+
+    resumo = gerar_resumo_estatistico(dados)
+
+    print("\nESTATÍSTICAS GERAIS:")
+    for chave, valor in resumo["gerais"].items():
+        print(f"{chave}: {valor}")
+
+    print("\nINSIGHTS:")
+    for insight in resumo["insights"]:
+        print("-", insight)
+
+    # ---- Módulo 5: Relatório ----
+    print("\nGERANDO RELATÓRIO...")
+
+    gerar_relatorio(dados, resumo)
+
+    print("\nPROCESSAMENTO FINALIZADO!")
 
 
 if __name__ == "__main__":

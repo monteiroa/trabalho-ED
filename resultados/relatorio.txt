@@ -1,0 +1,330 @@
+============================================================
+RELATÓRIO ESTATÍSTICO
+CHEGADAS DE ESTRANGEIROS - 2025
+============================================================
+
+APRESENTAÇÃO
+Este relatório apresenta uma análise dos dados de chegadas de estrangeiros no Brasil em 2025.
+
+ESTATÍSTICAS GERAIS
+------------------------------------------------------------
+Total de registros: 24.800
+Soma de chegadas: 9.287.196
+Média de chegadas: 374,48
+Maior quantidade: 261.100
+Menor quantidade: 1
+
+============================================================
+DISTRIBUIÇÃO POR VIA DE ACESSO
+============================================================
+Aérea: 6.132.901 chegadas | 14655 registros | 66.04%
+Terrestre: 2.864.866 chegadas | 7309 registros | 30.85%
+Marítima: 165.395 chegadas | 2065 registros | 1.78%
+Fluvial: 124.034 chegadas | 771 registros | 1.34%
+
+============================================================
+DISTRIBUIÇÃO POR UF
+============================================================
+São Paulo: 2.753.869 chegadas | 3402 registros | 29.65%
+Rio de Janeiro: 2.196.443 chegadas | 2407 registros | 23.65%
+Rio Grande do Sul: 1.535.806 chegadas | 3163 registros | 16.54%
+Paraná: 1.064.416 chegadas | 3160 registros | 11.46%
+Santa Catarina: 741.401 chegadas | 1600 registros | 7.98%
+Bahia: 211.539 chegadas | 1390 registros | 2.28%
+Ceará: 115.735 chegadas | 1021 registros | 1.25%
+Pernambuco: 113.273 chegadas | 1097 registros | 1.22%
+Distrito Federal: 111.084 chegadas | 1110 registros | 1.2%
+Roraima: 110.934 chegadas | 656 registros | 1.19%
+Mato Grosso do Sul: 81.634 chegadas | 751 registros | 0.88%
+Amapá: 52.044 chegadas | 674 registros | 0.56%
+Minas Gerais: 44.748 chegadas | 761 registros | 0.48%
+Pará: 38.242 chegadas | 850 registros | 0.41%
+Amazonas: 37.009 chegadas | 1181 registros | 0.4%
+Rio Grande do Norte: 32.393 chegadas | 469 registros | 0.35%
+Acre: 23.025 chegadas | 469 registros | 0.25%
+Alagoas: 16.806 chegadas | 245 registros | 0.18%
+Rondônia: 4.380 chegadas | 174 registros | 0.05%
+Mato Grosso: 1.285 chegadas | 114 registros | 0.01%
+Paraíba: 992 chegadas | 65 registros | 0.01%
+Goiás: 81 chegadas | 19 registros | 0.0%
+Maranhão: 39 chegadas | 11 registros | 0.0%
+Espírito Santo: 17 chegadas | 10 registros | 0.0%
+Sergipe: 1 chegadas | 1 registros | 0.0%
+
+============================================================
+DISTRIBUIÇÃO POR PAÍS
+============================================================
+Argentina: 3.386.823 chegadas | 638 registros | 36.47%
+Chile: 801.921 chegadas | 458 registros | 8.63%
+Estados Unidos: 759.637 chegadas | 477 registros | 8.18%
+Paraguai: 528.554 chegadas | 485 registros | 5.69%
+Uruguai: 524.729 chegadas | 480 registros | 5.65%
+França: 293.008 chegadas | 530 registros | 3.15%
+Portugal: 273.483 chegadas | 376 registros | 2.94%
+Alemanha: 209.854 chegadas | 526 registros | 2.26%
+Colômbia: 194.467 chegadas | 492 registros | 2.09%
+Itália: 190.342 chegadas | 484 registros | 2.05%
+Reino Unido: 187.396 chegadas | 447 registros | 2.02%
+Peru: 175.418 chegadas | 475 registros | 1.89%
+Venezuela: 169.346 chegadas | 469 registros | 1.82%
+Espanha: 160.484 chegadas | 499 registros | 1.73%
+Bolívia: 128.494 chegadas | 429 registros | 1.38%
+México: 121.884 chegadas | 367 registros | 1.31%
+Canadá: 103.163 chegadas | 352 registros | 1.11%
+China: 103.122 chegadas | 357 registros | 1.11%
+Japão: 68.719 chegadas | 290 registros | 0.74%
+Holanda: 64.773 chegadas | 401 registros | 0.7%
+Suíça: 63.604 chegadas | 411 registros | 0.68%
+Equador: 59.060 chegadas | 352 registros | 0.64%
+Austrália: 56.308 chegadas | 298 registros | 0.61%
+Irlanda: 48.935 chegadas | 309 registros | 0.53%
+Rússia: 35.289 chegadas | 365 registros | 0.38%
+Israel: 31.074 chegadas | 247 registros | 0.33%
+República da Coreia: 29.955 chegadas | 239 registros | 0.32%
+Bélgica: 29.891 chegadas | 356 registros | 0.32%
+Polônia: 29.777 chegadas | 319 registros | 0.32%
+Costa Rica: 29.068 chegadas | 231 registros | 0.31%
+Suécia: 22.802 chegadas | 299 registros | 0.25%
+Áustria: 21.089 chegadas | 308 registros | 0.23%
+Turquia: 18.783 chegadas | 226 registros | 0.2%
+África do Sul: 18.282 chegadas | 238 registros | 0.2%
+Índia: 17.515 chegadas | 219 registros | 0.19%
+Dinamarca: 17.293 chegadas | 270 registros | 0.19%
+Panamá: 16.492 chegadas | 174 registros | 0.18%
+República Dominicana: 16.337 chegadas | 276 registros | 0.18%
+Noruega: 15.453 chegadas | 244 registros | 0.17%
+Nova Zelândia: 12.978 chegadas | 237 registros | 0.14%
+Guatemala: 11.985 chegadas | 183 registros | 0.13%
+Romênia: 11.747 chegadas | 266 registros | 0.13%
+Suriname: 11.474 chegadas | 109 registros | 0.12%
+Grécia: 11.037 chegadas | 223 registros | 0.12%
+Angola: 9.134 chegadas | 100 registros | 0.1%
+Hungria: 8.713 chegadas | 206 registros | 0.09%
+República Tcheca: 8.589 chegadas | 235 registros | 0.09%
+Guiana: 7.721 chegadas | 128 registros | 0.08%
+Filipinas: 6.895 chegadas | 195 registros | 0.07%
+Marrocos: 6.742 chegadas | 164 registros | 0.07%
+Finlândia: 6.231 chegadas | 221 registros | 0.07%
+Indonésia: 6.227 chegadas | 109 registros | 0.07%
+Ucrânia: 5.982 chegadas | 268 registros | 0.06%
+Cingapura: 5.899 chegadas | 133 registros | 0.06%
+El Salvador: 5.326 chegadas | 169 registros | 0.06%
+Bulgária: 5.035 chegadas | 173 registros | 0.05%
+Taiwan: 5.003 chegadas | 136 registros | 0.05%
+Moçambique: 4.955 chegadas | 67 registros | 0.05%
+Honduras: 4.931 chegadas | 183 registros | 0.05%
+China, Hong Kong: 4.874 chegadas | 112 registros | 0.05%
+Tailândia: 4.848 chegadas | 105 registros | 0.05%
+Croácia: 4.713 chegadas | 177 registros | 0.05%
+Eslováquia: 4.691 chegadas | 182 registros | 0.05%
+Malásia: 4.257 chegadas | 104 registros | 0.05%
+Cuba: 4.110 chegadas | 233 registros | 0.04%
+Sérvia: 3.663 chegadas | 131 registros | 0.04%
+Lituânia: 3.104 chegadas | 163 registros | 0.03%
+Luxemburgo: 3.011 chegadas | 171 registros | 0.03%
+Líbano: 2.966 chegadas | 82 registros | 0.03%
+Emirados Árabes Unidos: 2.880 chegadas | 51 registros | 0.03%
+Nicarágua: 2.797 chegadas | 141 registros | 0.03%
+Irã: 2.610 chegadas | 59 registros | 0.03%
+Tunísia: 2.542 chegadas | 105 registros | 0.03%
+Egito: 2.472 chegadas | 74 registros | 0.03%
+Nigéria: 2.440 chegadas | 58 registros | 0.03%
+Eslovênia: 2.396 chegadas | 141 registros | 0.03%
+Casaquistão: 2.051 chegadas | 90 registros | 0.02%
+Estônia: 1.962 chegadas | 118 registros | 0.02%
+Haiti: 1.833 chegadas | 149 registros | 0.02%
+Arábia Saudita: 1.753 chegadas | 50 registros | 0.02%
+Gana: 1.712 chegadas | 54 registros | 0.02%
+Letônia: 1.587 chegadas | 134 registros | 0.02%
+Quênia: 1.560 chegadas | 50 registros | 0.02%
+Jamaica: 1.497 chegadas | 103 registros | 0.02%
+Trinidad e Tobago: 1.344 chegadas | 93 registros | 0.01%
+Bielorússia: 1.333 chegadas | 117 registros | 0.01%
+Paquistão: 1.220 chegadas | 93 registros | 0.01%
+Catar: 1.152 chegadas | 30 registros | 0.01%
+Congo: 1.128 chegadas | 34 registros | 0.01%
+Malta: 1.115 chegadas | 97 registros | 0.01%
+Vietnã: 1.081 chegadas | 62 registros | 0.01%
+Armênia: 1.025 chegadas | 88 registros | 0.01%
+Chipre: 861 chegadas | 79 registros | 0.01%
+Geórgia: 854 chegadas | 64 registros | 0.01%
+Islândia: 847 chegadas | 101 registros | 0.01%
+Albânia: 833 chegadas | 94 registros | 0.01%
+Bangladesh: 822 chegadas | 42 registros | 0.01%
+Camarões: 805 chegadas | 49 registros | 0.01%
+República Democrática do Congo: 794 chegadas | 40 registros | 0.01%
+Etiópia: 741 chegadas | 39 registros | 0.01%
+Cabo Verde: 723 chegadas | 99 registros | 0.01%
+Uzbequistão: 665 chegadas | 44 registros | 0.01%
+Síria: 619 chegadas | 42 registros | 0.01%
+Zimbábue: 616 chegadas | 40 registros | 0.01%
+Jordânia: 555 chegadas | 38 registros | 0.01%
+Tanzânia: 555 chegadas | 29 registros | 0.01%
+Uganda: 531 chegadas | 49 registros | 0.01%
+Argélia: 515 chegadas | 82 registros | 0.01%
+Macedônia: 502 chegadas | 59 registros | 0.01%
+Bósnia-Herzegovina: 464 chegadas | 56 registros | 0.0%
+Namíbia: 433 chegadas | 28 registros | 0.0%
+Palestina: 433 chegadas | 29 registros | 0.0%
+Bahamas: 427 chegadas | 63 registros | 0.0%
+Guiné: 425 chegadas | 22 registros | 0.0%
+Azerbaijão: 424 chegadas | 37 registros | 0.0%
+Senegal: 421 chegadas | 50 registros | 0.0%
+Costa do Marfim: 396 chegadas | 46 registros | 0.0%
+Nepal: 389 chegadas | 45 registros | 0.0%
+Benin: 360 chegadas | 39 registros | 0.0%
+Guiné-Bissau: 346 chegadas | 64 registros | 0.0%
+Dominica: 344 chegadas | 50 registros | 0.0%
+Barbados: 329 chegadas | 50 registros | 0.0%
+Mongólia: 306 chegadas | 45 registros | 0.0%
+São Cristóvão e Nevis: 304 chegadas | 56 registros | 0.0%
+Montenegro: 292 chegadas | 46 registros | 0.0%
+Togo: 292 chegadas | 30 registros | 0.0%
+Mauritânia: 286 chegadas | 19 registros | 0.0%
+Belize: 283 chegadas | 50 registros | 0.0%
+Zâmbia: 272 chegadas | 27 registros | 0.0%
+Iraque: 267 chegadas | 28 registros | 0.0%
+Moldávia: 265 chegadas | 51 registros | 0.0%
+Andorra: 245 chegadas | 66 registros | 0.0%
+Sudão: 244 chegadas | 23 registros | 0.0%
+Kuwait: 242 chegadas | 37 registros | 0.0%
+Sri Lanka: 234 chegadas | 42 registros | 0.0%
+China, Macao: 217 chegadas | 30 registros | 0.0%
+Omã: 214 chegadas | 24 registros | 0.0%
+Iêmen: 201 chegadas | 21 registros | 0.0%
+Burkina Faso: 200 chegadas | 29 registros | 0.0%
+Líbia: 196 chegadas | 24 registros | 0.0%
+Botsuana: 194 chegadas | 23 registros | 0.0%
+Maurício: 193 chegadas | 36 registros | 0.0%
+Malauí: 190 chegadas | 20 registros | 0.0%
+Granada: 177 chegadas | 45 registros | 0.0%
+Liechtenstein: 172 chegadas | 54 registros | 0.0%
+Afeganistão: 170 chegadas | 58 registros | 0.0%
+Mali: 170 chegadas | 30 registros | 0.0%
+Santa Lúcia: 164 chegadas | 60 registros | 0.0%
+Antígua e Barbuda: 152 chegadas | 49 registros | 0.0%
+São Tome e Príncipe: 152 chegadas | 44 registros | 0.0%
+Fiji: 151 chegadas | 32 registros | 0.0%
+Ruanda: 150 chegadas | 30 registros | 0.0%
+Gâmbia: 131 chegadas | 20 registros | 0.0%
+Madagascar: 131 chegadas | 44 registros | 0.0%
+Quirguistão: 121 chegadas | 20 registros | 0.0%
+Serra Leoa: 120 chegadas | 21 registros | 0.0%
+Chade: 119 chegadas | 10 registros | 0.0%
+Barein: 100 chegadas | 27 registros | 0.0%
+Gabão: 99 chegadas | 31 registros | 0.0%
+Camboja: 95 chegadas | 16 registros | 0.0%
+República do Kosovo: 92 chegadas | 25 registros | 0.0%
+Libéria: 88 chegadas | 20 registros | 0.0%
+Somália: 85 chegadas | 12 registros | 0.0%
+Mônaco: 84 chegadas | 37 registros | 0.0%
+Burundi: 82 chegadas | 15 registros | 0.0%
+Timor Leste: 78 chegadas | 18 registros | 0.0%
+Mianma: 73 chegadas | 24 registros | 0.0%
+San Marino: 73 chegadas | 37 registros | 0.0%
+Papua Nova Guiné: 72 chegadas | 13 registros | 0.0%
+Butão: 63 chegadas | 17 registros | 0.0%
+Lesoto: 63 chegadas | 13 registros | 0.0%
+Suazilândia: 57 chegadas | 10 registros | 0.0%
+Guiné Equatorial: 50 chegadas | 15 registros | 0.0%
+Países não especificados: 48 chegadas | 26 registros | 0.0%
+Vanuatu: 46 chegadas | 12 registros | 0.0%
+São Vicente e Granadinas: 44 chegadas | 22 registros | 0.0%
+Laos: 42 chegadas | 11 registros | 0.0%
+Sudão do Sul: 41 chegadas | 9 registros | 0.0%
+Antilhas Holandesas: 39 chegadas | 27 registros | 0.0%
+República Centro Africana: 38 chegadas | 16 registros | 0.0%
+Tadjiquistão: 37 chegadas | 14 registros | 0.0%
+Seichelles: 35 chegadas | 14 registros | 0.0%
+Comores: 32 chegadas | 13 registros | 0.0%
+Turcomenistão: 31 chegadas | 10 registros | 0.0%
+Ilhas Salomão: 31 chegadas | 6 registros | 0.0%
+Maldivas: 30 chegadas | 13 registros | 0.0%
+Níger: 29 chegadas | 9 registros | 0.0%
+Tuvalu: 29 chegadas | 6 registros | 0.0%
+Samoa: 27 chegadas | 10 registros | 0.0%
+Brunei: 24 chegadas | 10 registros | 0.0%
+Palau: 19 chegadas | 2 registros | 0.0%
+Eritréia: 17 chegadas | 9 registros | 0.0%
+Porto Rico: 16 chegadas | 11 registros | 0.0%
+Tonga: 15 chegadas | 5 registros | 0.0%
+Micronésia: 14 chegadas | 6 registros | 0.0%
+Kiribati: 13 chegadas | 4 registros | 0.0%
+Djibouti: 12 chegadas | 4 registros | 0.0%
+Ilhas Marshall: 12 chegadas | 3 registros | 0.0%
+Vaticano: 7 chegadas | 5 registros | 0.0%
+Coreia do Norte: 6 chegadas | 4 registros | 0.0%
+Guiana Francesa: 5 chegadas | 5 registros | 0.0%
+Nauru: 2 chegadas | 2 registros | 0.0%
+
+============================================================
+DISTRIBUIÇÃO POR MÊS
+============================================================
+Janeiro: 1.483.669 chegadas | 2393 registros | 15.98%
+Fevereiro: 1.326.884 chegadas | 2323 registros | 14.29%
+Março: 929.096 chegadas | 2204 registros | 10.0%
+Dezembro: 896.488 chegadas | 2385 registros | 9.65%
+Novembro: 704.159 chegadas | 2370 registros | 7.58%
+Abril: 686.239 chegadas | 2021 registros | 7.39%
+Julho: 620.143 chegadas | 1873 registros | 6.68%
+Outubro: 587.312 chegadas | 1946 registros | 6.32%
+Agosto: 576.049 chegadas | 1838 registros | 6.2%
+Setembro: 570.934 chegadas | 1828 registros | 6.15%
+Maio: 461.341 chegadas | 1792 registros | 4.97%
+Junho: 444.882 chegadas | 1827 registros | 4.79%
+
+============================================================
+TOP 10 PAÍSES COM MAIS CHEGADAS
+============================================================
+1º - Argentina: 3.386.823 chegadas
+2º - Chile: 801.921 chegadas
+3º - Estados Unidos: 759.637 chegadas
+4º - Paraguai: 528.554 chegadas
+5º - Uruguai: 524.729 chegadas
+6º - França: 293.008 chegadas
+7º - Portugal: 273.483 chegadas
+8º - Alemanha: 209.854 chegadas
+9º - Colômbia: 194.467 chegadas
+10º - Itália: 190.342 chegadas
+
+============================================================
+TOP 10 PAÍSES COM MENOS CHEGADAS
+============================================================
+1º - Nauru: 2 chegadas
+2º - Guiana Francesa: 5 chegadas
+3º - Coreia do Norte: 6 chegadas
+4º - Vaticano: 7 chegadas
+5º - Djibouti: 12 chegadas
+6º - Ilhas Marshall: 12 chegadas
+7º - Kiribati: 13 chegadas
+8º - Micronésia: 14 chegadas
+9º - Tonga: 15 chegadas
+10º - Porto Rico: 16 chegadas
+
+============================================================
+TOP 10 UFs
+============================================================
+1º - São Paulo: 2.753.869 chegadas
+2º - Rio de Janeiro: 2.196.443 chegadas
+3º - Rio Grande do Sul: 1.535.806 chegadas
+4º - Paraná: 1.064.416 chegadas
+5º - Santa Catarina: 741.401 chegadas
+6º - Bahia: 211.539 chegadas
+7º - Ceará: 115.735 chegadas
+8º - Pernambuco: 113.273 chegadas
+9º - Distrito Federal: 111.084 chegadas
+10º - Roraima: 110.934 chegadas
+
+============================================================
+INSIGHTS DA ANÁLISE
+============================================================
+- Foram registradas 9.287.196 chegadas de estrangeiros em 24.800 registros analisados.
+- A principal via de acesso é 'Aérea', concentrando 66.04% do total de chegadas.
+- O país com maior volume de visitantes é 'Argentina'. com 3.386.823 chegadas (36.47%).
+- A UF que mais recebeu estrangeiros foi 'São Paulo', representando 29.65% do total.
+- O mês de maior movimento foi 'Janeiro'. com 1.483.669 chegadas (15.98%).
+- O maior pico em um único registro foi de 261.100 chegadas (Argentina via Terrestre em Rio Grande do Sul. Janeiro).
+
+============================================================
+FIM DO RELATÓRIO
+============================================================
