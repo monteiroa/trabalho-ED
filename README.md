@@ -1,5 +1,7 @@
 # Trabalho-ED — Sistema de Análise de Dados do Turismo no Brasil
 
+**Importação, consulta e análise de dados sobre o turismo internacional no Brasil.**
+
 ## Sobre o projeto
 
 Este projeto foi desenvolvido como trabalho final da disciplina de Estruturas de Dados, do curso de Análise e Desenvolvimento de Sistemas (ADS), do Instituto Federal do Maranhão (IFMA) – Campus Grajaú.
@@ -11,17 +13,20 @@ A aplicação permite importar e armazenar dados, realizar consultas, aplicar fi
 ## Funcionalidades
 
 ### 1. Importação e armazenamento
+
 - Leitura de arquivos CSV.
 - Processamento e organização dos registros.
 - Armazenamento dos dados em listas de dicionários.
 
 ### 2. Consultas
+
 - Busca de registros.
 - Filtragem de informações.
 - Pesquisa por país e outros critérios.
 - Ordenação dos resultados.
 
 ### 3. Estatísticas e análise de dados
+
 - Quantidade total de registros.
 - Cálculo de soma e média.
 - Identificação de valores máximos e mínimos.
@@ -30,16 +35,28 @@ A aplicação permite importar e armazenar dados, realizar consultas, aplicar fi
 - Classificação e geração de rankings.
 
 ### 4. Relatórios
+
 - Geração de relatórios em arquivo TXT.
 - Organização de informações estatísticas.
 - Apresentação dos resultados das consultas e análises.
 
 ### 5. Interface gráfica
+
 - Visualização de indicadores gerais.
 - Pesquisa e consulta de registros.
 - Aplicação de filtros.
 - Visualização de rankings.
 - Geração de relatórios.
+
+## Demonstração do sistema
+
+![Tela inicial](docs/imagens/Tela-inicial.png)
+
+![Consultas](docs/imagens/consulta.png)
+
+![Análise](docs/imagens/analise.png)
+
+![Relatório gerado](docs/imagens/gerado.png)
 
 ## Tecnologias utilizadas
 
@@ -71,7 +88,14 @@ Trabalho-ED/
 │
 ├── dados/
 │   └── original/
-│       └── arquivo.csv
+│       └── chegadas_2025.csv
+│
+├── docs/
+│   └── imagens/
+│       ├── Tela-inicial.png
+│       ├── consulta.png
+│       ├── analise.png
+│       └── gerado.png
 │
 ├── src/
 │   ├── __init__.py
@@ -82,7 +106,8 @@ Trabalho-ED/
 │   ├── estatisticas.py
 │   └── relatorio.py
 │
-├── relatorios/
+├── resultados/
+│   └── relatorio.txt
 │
 └── README.md
 ```
@@ -152,4 +177,4 @@ Aplicar, na prática, os conhecimentos adquiridos na disciplina de Estruturas de
 
 **Disciplina:** Estruturas de Dados.
 
-**Repositório:** https://github.com/monteiroa/trabalho-ED
+**Repositório:** [github.com/monteiroa/trabalho-ED](https://github.com/monteiroa/trabalho-ED)
