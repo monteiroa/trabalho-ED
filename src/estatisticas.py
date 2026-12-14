@@ -65,24 +65,27 @@ def ranking_categoria(dados, campo, top_n=10, maiores=True):
     return ordenado[:top_n]
 
 # Extrai descobertas automáticas (líderes e pico) a partir das estatísticas
+def fmt(n):
+    return f"{n:,}".replace(",", ".")
+
 def gerar_insights(dados, gerais, dist_via, dist_uf, dist_pais, dist_mes):
     if not dados or gerais["soma_chegadas"] == 0:
         return ["Sem dados suficientes para gerar insights."]
 
-    via_lider, info_via = max(dist_via.items(), key=lambda x: x[1] ["chegadas"])
-    uf_lider, info_uf, = max(dist_uf.items(), key=lambda x: x[1]["chegadas"])
-    pais_lider, info_pais, = max(dist_pais.items(), key=lambda x: x[1]["chegadas"])
+    via_lider, info_via = max(dist_via.items(), key=lambda x: x[1]["chegadas"])
+    uf_lider, info_uf = max(dist_uf.items(), key=lambda x: x[1]["chegadas"])
+    pais_lider, info_pais = max(dist_pais.items(), key=lambda x: x[1]["chegadas"])
     mes_lider, info_mes = max(dist_mes.items(), key=lambda x: x[1]["chegadas"])
 
     registro_pico = max(dados, key=lambda r: r["Chegadas"])
 
     return [
-        f"Foram registradas {gerais['soma_chegadas']:,} chegadas de estrangeiros em {gerais['total_registros']:,} registros analisados.".replace(",", "."),
+        f"Foram registradas {fmt(gerais['soma_chegadas'])} chegadas de estrangeiros em {fmt(gerais['total_registros'])} registros analisados.",
         f"A principal via de acesso é '{via_lider}', concentrando {info_via['percentual']}% do total de chegadas.",
-        f"O país com maior volume de visitantes é '{pais_lider}', com {info_pais['chegadas']:,} chegadas ({info_pais['percentual']}%).".replace(",", "."),
+        f"O país com maior volume de visitantes é '{pais_lider}', com {fmt(info_pais['chegadas'])} chegadas ({info_pais['percentual']}%).",
         f"A UF que mais recebeu estrangeiros foi '{uf_lider}', representando {info_uf['percentual']}% do total.",
-        f"O mês de maior movimento foi '{mes_lider}', com {info_mes['chegadas']:,} chegadas ({info_mes['percentual']}%).".replace(",", "."),
-        f"O maior pico em um único registro foi de {registro_pico['Chegadas']:,} chegadas ({registro_pico['nome_pais_correto']} via {registro_pico['Via_de_acesso']} em {registro_pico['UF']}, {registro_pico['mes']}).".replace(",", "."),
+        f"O mês de maior movimento foi '{mes_lider}', com {fmt(info_mes['chegadas'])} chegadas ({info_mes['percentual']}%).",
+        f"O maior pico em um único registro foi de {fmt(registro_pico['Chegadas'])} chegadas ({registro_pico['nome_pais_correto']} via {registro_pico['Via_de_acesso']} em {registro_pico['UF']}, {registro_pico['mes']}).",
     ]
 
 # Consolida todas as estatísticas, rankings e insights para o main.py e relatorio.py

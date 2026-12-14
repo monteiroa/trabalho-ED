@@ -92,14 +92,20 @@ def main():
                 continue
             encontrados = buscar_por_texto(dados, "nome_pais_correto", termo)
             exibir_resultados(encontrados)
-            
+
         elif opcao == "2":
             uf = input("Digite o nome exato da UF (ex: São Paulo): ").strip()
+            if not uf:
+                print("\nAviso: o nome da UF não pode ficar vazio.")
+                continue
             encontrados = filtrar_por_categoria(dados, "UF", uf)
             exibir_resultados(encontrados)
 
         elif opcao == "3":
             via = input("Digite a via de acesso (ex: Aérea, Terrestre, Marítima): ").strip()
+            if not via:
+                print("\nAviso: a via de acesso não pode ficar vazia.")
+                continue
             encontrados = filtrar_por_categoria(dados, "Via_de_acesso", via)
             exibir_resultados(encontrados)
 
@@ -107,6 +113,9 @@ def main():
             try:
                 minimo = int(input("Valor mínimo de chegadas (ex: 50000): ").strip())
                 maximo = int(input("Valor máximo de chegadas (ex: 300000): ").strip())
+                if minimo > maximo:
+                    print("\nAviso: o valor mínimo não pode ser maior que o máximo.")
+                    continue
                 encontrados = filtrar_por_intervalo(dados, "Chegadas", minimo, maximo)
                 exibir_resultados(encontrados)
             except ValueError:
@@ -115,15 +124,16 @@ def main():
         elif opcao == "5":
             try:
                 n = int(input("Quantos registros deseja listar? (ex: 5 ou 10): ").strip())
+                if n < 1:
+                    print("\nAviso: informe um número inteiro maior ou igual a 1.")
+                    continue
                 top_n = obter_top_n(dados, "Chegadas", n=n, maiores=True)
                 print(f"\nTOP {n} MAIORES REGISTROS INDIVIDUAIS:")
-
                 for pos, reg in enumerate(top_n, start=1):
                     print(
                         f"{pos}º - {reg['nome_pais_correto']} | {reg['UF']} | "
                         f"{reg['Via_de_acesso']} | {reg['mes']}: {reg['Chegadas']} chegadas"
                     )
-
             except ValueError:
                 print("\nErro: digite um número inteiro válido.")
 
