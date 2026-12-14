@@ -9,6 +9,9 @@ def buscar_por_texto(dataset, campo, termo):
     """
     resultados = []
     termo_limpo = str(termo).strip().lower()
+
+    if not termo_limpo:
+        return resultados
     
     for registro in dataset:
         if campo in registro:
@@ -25,7 +28,10 @@ def filtrar_por_categoria(dataset, campo, valor_exato):
     """
     resultados = []
     alvo = str(valor_exato).strip().lower()
-    
+
+    if not alvo:
+        return resultados
+        
     for registro in dataset:
         if campo in registro and str(registro[campo]).strip().lower() == alvo:
             resultados.append(registro)

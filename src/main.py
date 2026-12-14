@@ -87,9 +87,12 @@ def main():
 
         if opcao == "1":
             termo = input("Digite o nome (ou parte) do país (ex: Argentina): ").strip()
+            if not termo:
+                print("\nAviso: o termo de busca não pode ficar vazio.")
+                continue
             encontrados = buscar_por_texto(dados, "nome_pais_correto", termo)
             exibir_resultados(encontrados)
-
+            
         elif opcao == "2":
             uf = input("Digite o nome exato da UF (ex: São Paulo): ").strip()
             encontrados = filtrar_por_categoria(dados, "UF", uf)
