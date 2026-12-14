@@ -1,4 +1,3 @@
-
 # Trabalho-ED — Sistema de Análise de Dados do Turismo no Brasil
 
 ## Sobre o projeto
@@ -7,9 +6,7 @@ Este projeto foi desenvolvido como trabalho final da disciplina de Estruturas de
 
 O sistema tem como objetivo processar e analisar dados relacionados ao turismo no Brasil, utilizando informações sobre chegadas de turistas internacionais.
 
-A aplicação permite importar e armazenar dados, realizar consultas, aplicar filtros, calcular estatísticas e gerar relatórios com informações extraídas da base de dados.
-
-O sistema é desenvolvido em Python e executado pelo terminal, aplicando conceitos de estruturas de dados e algoritmos estudados na disciplina.
+A aplicação permite importar e armazenar dados, realizar consultas, aplicar filtros, calcular estatísticas e gerar relatórios. O projeto também conta com uma interface gráfica desktop desenvolvida com Tkinter.
 
 ## Funcionalidades
 
@@ -21,6 +18,7 @@ O sistema é desenvolvido em Python e executado pelo terminal, aplicando conceit
 ### 2. Consultas
 - Busca de registros.
 - Filtragem de informações.
+- Pesquisa por país e outros critérios.
 - Ordenação dos resultados.
 
 ### 3. Estatísticas e análise de dados
@@ -29,16 +27,24 @@ O sistema é desenvolvido em Python e executado pelo terminal, aplicando conceit
 - Identificação de valores máximos e mínimos.
 - Frequência e distribuição de informações.
 - Análise comparativa dos dados.
-- Identificação de padrões.
+- Classificação e geração de rankings.
 
 ### 4. Relatórios
-- Geração de relatórios.
+- Geração de relatórios em arquivo TXT.
 - Organização de informações estatísticas.
 - Apresentação dos resultados das consultas e análises.
+
+### 5. Interface gráfica
+- Visualização de indicadores gerais.
+- Pesquisa e consulta de registros.
+- Aplicação de filtros.
+- Visualização de rankings.
+- Geração de relatórios.
 
 ## Tecnologias utilizadas
 
 - Python 3
+- Tkinter
 - Arquivos CSV
 - Git
 - GitHub
@@ -58,7 +64,41 @@ Entre os campos disponíveis estão:
 - Ano;
 - Quantidade de chegadas.
 
-## Como executar
+## Estrutura de pastas
+
+```text
+Trabalho-ED/
+│
+├── dados/
+│   └── original/
+│       └── arquivo.csv
+│
+├── src/
+│   ├── __init__.py
+│   ├── main.py
+│   ├── interface.py
+│   ├── importacao.py
+│   ├── consultas.py
+│   ├── estatisticas.py
+│   └── relatorio.py
+│
+├── relatorios/
+│
+└── README.md
+```
+
+## Organização dos módulos
+
+| Arquivo | Responsabilidade |
+|---|---|
+| `main.py` | Executa o sistema pelo terminal. |
+| `interface.py` | Apresenta a interface gráfica com Tkinter. |
+| `importacao.py` | Importa e organiza os dados turísticos. |
+| `consultas.py` | Realiza pesquisas e filtros. |
+| `estatisticas.py` | Calcula indicadores e estatísticas. |
+| `relatorio.py` | Gera relatórios com os resultados. |
+
+## Como executar o projeto
 
 ### 1. Pré-requisitos
 
@@ -77,12 +117,16 @@ git clone https://github.com/monteiroa/trabalho-ED.git
 cd trabalho-ED
 ```
 
-### 4. Executar o sistema
-
-Na pasta raiz do projeto, execute:
+### 4. Executar pelo terminal
 
 ```bash
 python -m src.main
+```
+
+### 5. Executar a interface gráfica
+
+```bash
+python -m src.interface
 ```
 
 ## Estruturas de dados utilizadas
