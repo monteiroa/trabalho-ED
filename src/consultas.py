@@ -1,7 +1,7 @@
 # ==============================================================================
 # MÓDULO DE CONSULTAS (BUSCA, FILTRO E ORDENAÇÃO)
 # ==============================================================================
-
+# 1. Busca parcial por texto (ignora maiúsculas/minúsculas e acha trechos de palavras)
 def buscar_por_texto(dataset, campo, termo):
     """
     Busca linear (O(n)) que retorna todos os registros onde 'termo'
@@ -21,7 +21,7 @@ def buscar_por_texto(dataset, campo, termo):
                 
     return resultados
 
-
+# 2. Filtro exato por categoria (isola um grupo específico, como UF ou Via de acesso)
 def filtrar_por_categoria(dataset, campo, valor_exato):
     """
     Filtra registros que correspondem exatamente a uma categoria (ex: UF == 'MA').
@@ -38,7 +38,7 @@ def filtrar_por_categoria(dataset, campo, valor_exato):
             
     return resultados
 
-
+# 3. Filtro numérico por faixa (pega valores entre um mínimo e um máximo)
 def filtrar_por_intervalo(dataset, campo_numerico, minimo, maximo):
     """
     Filtra registros cujo valor numérico esteja dentro do intervalo [minimo, maximo].
@@ -52,7 +52,7 @@ def filtrar_por_intervalo(dataset, campo_numerico, minimo, maximo):
                 
     return resultados
 
-
+# 4. Ordenação Merge Sort: divide a lista ao meio recursivamente até sobrar 1 item
 def ordenar_registros(dataset, campo, decrescente=True):
     """
     Ordena uma lista de dicionários usando Merge Sort (Complexidade O(n log n)).
@@ -67,7 +67,7 @@ def ordenar_registros(dataset, campo, decrescente=True):
 
     return _intercalar(metade_esquerda, metade_direita, campo, decrescente)
 
-
+# 5. Auxiliar do Merge Sort: junta as metades comparando quem é maior ou menor
 def _intercalar(esquerda, direita, campo, decrescente):
     """Função auxiliar do Merge Sort para mesclar duas sublistas ordenadas."""
     lista_ordenada = []
@@ -101,7 +101,7 @@ def _intercalar(esquerda, direita, campo, decrescente):
     
     return lista_ordenada
 
-
+# 6. Gera rankings: ordena os números válidos e corta apenas os N primeiros
 def obter_top_n(dataset, campo_numerico, n=10, maiores=True):
     """
     Atalho útil para o colega de Relatório/Estatísticas:
