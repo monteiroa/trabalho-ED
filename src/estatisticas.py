@@ -26,6 +26,10 @@ def calcular_estatisticas_gerais(dados):
 
 # Agrupa chegadas, quantidade de registros e percentual por categoria
 def distribuicao_por_categoria(dados, campo):
+    distribuicao = {}
+    if not dados:
+        return distribuicao
+
     total_chegadas_geral = sum(reg["Chegadas"] for reg in dados)
     soma_por_cat = {}
     freq_registros = {}
@@ -35,18 +39,18 @@ def distribuicao_por_categoria(dados, campo):
         soma_por_cat[chave] = soma_por_cat.get(chave, 0) + reg["Chegadas"]
         freq_registros[chave] = freq_registros.get(chave, 0) + 1
 
-        distribuicao = {}
-        for categoria, total_cat in soma_por_cat.items():
-            percentual = (
-                round((total_cat / total_chegadas_geral) * 100, 2)
-                if total_chegadas_geral > 0
-                else 0.0
-            )
-            distribuicao[categoria] = {
-                "chegadas": total_cat,
-                "registros": freq_registros[categoria],
-                "percentual": percentual,
-            }
+
+    for categoria, total_cat in soma_por_cat.items():
+        percentual = (
+            round((total_cat / total_chegadas_geral) * 100, 2)
+            if total_chegadas_geral > 0
+            else 0.0
+        )
+        distribuicao[categoria] = {
+            "chegadas": total_cat,
+            "registros": freq_registros[categoria],
+            "percentual": percentual,
+        }
 
     return distribuicao
 
