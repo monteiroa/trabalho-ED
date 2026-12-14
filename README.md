@@ -50,11 +50,27 @@ A aplicação permite importar e armazenar dados, realizar consultas, aplicar fi
 
 ## Demonstração do sistema
 
+### 1. Tela inicial
+
+Apresenta a tela principal do sistema, permitindo acessar as funcionalidades de consulta, análise de dados e geração de relatórios.
+
 ![Tela inicial](docs/imagens/Tela-inicial.png)
 
-![Consultas](docs/imagens/consulta.png)
+### 2. Tela de consultas
 
-![Análise](docs/imagens/analise.png)
+Permite realizar consultas nos dados turísticos, utilizando opções de pesquisa e filtros para localizar informações específicas.
+
+![Tela de consultas](docs/imagens/consulta.png)
+
+### 3. Tela de análise de dados
+
+Apresenta os resultados das análises estatísticas, facilitando a interpretação dos dados e a identificação de informações relevantes sobre o turismo no Brasil.
+
+![Tela de análise](docs/imagens/analise.png)
+
+### 4. Relatório gerado
+
+Demonstra o resultado da geração de relatórios, reunindo informações e resultados das consultas e análises realizadas pelo sistema.
 
 ![Relatório gerado](docs/imagens/gerado.png)
 
