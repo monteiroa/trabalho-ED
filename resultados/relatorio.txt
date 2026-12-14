@@ -320,10 +320,10 @@ INSIGHTS DA ANÁLISE
 ============================================================
 - Foram registradas 9.287.196 chegadas de estrangeiros em 24.800 registros analisados.
 - A principal via de acesso é 'Aérea', concentrando 66.04% do total de chegadas.
-- O país com maior volume de visitantes é 'Argentina'. com 3.386.823 chegadas (36.47%).
+- O país com maior volume de visitantes é 'Argentina', com 3.386.823 chegadas (36.47%).
 - A UF que mais recebeu estrangeiros foi 'São Paulo', representando 29.65% do total.
-- O mês de maior movimento foi 'Janeiro'. com 1.483.669 chegadas (15.98%).
-- O maior pico em um único registro foi de 261.100 chegadas (Argentina via Terrestre em Rio Grande do Sul. Janeiro).
+- O mês de maior movimento foi 'Janeiro', com 1.483.669 chegadas (15.98%).
+- O maior pico em um único registro foi de 261.100 chegadas (Argentina via Terrestre em Rio Grande do Sul, Janeiro).
 
 ============================================================
 FIM DO RELATÓRIO
